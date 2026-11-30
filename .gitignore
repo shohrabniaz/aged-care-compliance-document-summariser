@@ -10,3 +10,5 @@ Speaker_Only/
 .sixth/
 .venv/
 output/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,52 @@
+[
+  {
+    "document": "gold_doc_01.md",
+    "note": "SYNTHETIC — hand-labelled example, not real-world data",
+    "labels": [
+      {"sentence_index": 0, "category": "obligation"},
+      {"sentence_index": 0, "category": "responsibility"},
+      {"sentence_index": 0, "category": "action"},
+      {"sentence_index": 1, "category": "obligation"},
+      {"sentence_index": 1, "category": "action"},
+      {"sentence_index": 2, "category": "obligation"},
+      {"sentence_index": 2, "category": "deadline"},
+      {"sentence_index": 2, "category": "action"},
+      {"sentence_index": 3, "category": "obligation"},
+      {"sentence_index": 3, "category": "responsibility"},
+      {"sentence_index": 4, "category": "risk"},
+      {"sentence_index": 5, "category": "obligation"},
+      {"sentence_index": 5, "category": "action"},
+      {"sentence_index": 5, "category": "responsibility"},
+      {"sentence_index": 5, "category": "deadline"},
+      {"sentence_index": 6, "category": "obligation"},
+      {"sentence_index": 6, "category": "action"},
+      {"sentence_index": 6, "category": "responsibility"},
+      {"sentence_index": 7, "category": "responsibility"},
+      {"sentence_index": 8, "category": "risk"},
+      {"sentence_index": 8, "category": "obligation"},
+      {"sentence_index": 8, "category": "deadline"}
+    ]
+  },
+  {
+    "document": "gold_doc_02.md",
+    "note": "SYNTHETIC — hand-labelled example, not real-world data",
+    "labels": [
+      {"sentence_index": 0, "category": "obligation"},
+      {"sentence_index": 0, "category": "responsibility"},
+      {"sentence_index": 0, "category": "action"},
+      {"sentence_index": 1, "category": "obligation"},
+      {"sentence_index": 1, "category": "deadline"},
+      {"sentence_index": 2, "category": "obligation"},
+      {"sentence_index": 2, "category": "responsibility"},
+      {"sentence_index": 2, "category": "action"},
+      {"sentence_index": 3, "category": "risk"},
+      {"sentence_index": 4, "category": "responsibility"},
+      {"sentence_index": 6, "category": "obligation"},
+      {"sentence_index": 6, "category": "deadline"},
+      {"sentence_index": 7, "category": "obligation"},
+      {"sentence_index": 7, "category": "deadline"},
+      {"sentence_index": 7, "category": "responsibility"},
+      {"sentence_index": 7, "category": "action"}
+    ]
+  }
+]
